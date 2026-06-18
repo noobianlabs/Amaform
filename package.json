@@ -1,0 +1,48 @@
+{
+  "name": "amaform",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@tesseract.js-data/eng": "^1.0.0",
+    "idb-keyval": "latest",
+    "konva": "latest",
+    "lucide-react": "latest",
+    "pdf-lib": "latest",
+    "pdfjs-dist": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-konva": "latest",
+    "tesseract.js": "latest"
+  },
+  "devDependencies": {
+    "@eslint/js": "latest",
+    "@testing-library/jest-dom": "latest",
+    "@testing-library/react": "latest",
+    "@testing-library/user-event": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@vitejs/plugin-react": "latest",
+    "eslint": "latest",
+    "fake-indexeddb": "^6.2.5",
+    "jsdom": "latest",
+    "playwright": "^1.61.0",
+    "typescript": "latest",
+    "typescript-eslint": "latest",
+    "vite": "latest",
+    "vitest": "latest"
+  },
+  "packageManager": "pnpm@11.0.7",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "tesseract.js"
+    ]
+  }
+}
